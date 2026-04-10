@@ -1,0 +1,41 @@
+ body { 
+    font-family: 'Segoe UI', sans-serif; 
+    background-color: #f0f2f5; 
+    display: flex; 
+    justify-content: center; 
+    padding: 50px; }
+
+
+.todo {           
+    background: rgb(131, 240, 173); 
+    padding: 2rem; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+    width: 100%; 
+    max-width: 400px; }
+
+
+h2 { 
+    text-align: center; 
+    font-weight: 800;
+    color: #333; }
+
+.añadidos{
+    display: flex;
+    align-items: center;
+    color:white;
+    background: rgb(91, 192, 187);
+    padding: 2rem; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+    width: 100%; 
+    max-width: 330px; 
+    margin-top:2rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hecha {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
